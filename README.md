@@ -2,7 +2,7 @@
 
 Probability, premium and positioning heatmaps for any stock with options.
 
-### [Download free for Windows](https://licence.optionscone.com/get/free) &middot; [Website](https://nikolai-alexander.com/OptionsCone/) &middot; [OptionsCone Pro](https://nikolai-alexander.com/OptionsCone/#pro)
+### [Download free for Windows](https://licence.optionscone.com/get/free) &middot; [Website](https://nikolai-alexander.com/OptionsCone/)
 
 OptionsCone turns the option chain into heatmaps on the price chart: touch and
 expiry probabilities, implied volatility, open interest, spreads and time value,
@@ -27,7 +27,7 @@ about an unknown app, click *More info*, then *Run anyway*.
 prices, and the maps for implied volatility, open interest, volume, bid-ask
 spread and time value per day.
 
-**[Pro](https://nikolai-alexander.com/OptionsCone/#pro)** adds the realized odds 10y and adaptive, the
+**Pro** adds the realized odds 10y and adaptive, the
 implied vs realized map, the expected value and the average and tail risk per
 premium of every short option, the GEX heatmap, and every new function as it
 comes. Pro is installed from inside the app.
@@ -41,8 +41,7 @@ comes. Pro is installed from inside the app.
 
 ## Questions and problems
 
-Open an [issue](https://github.com/nikkn/OptionsCone/issues), or reach me on X,
-[@nikkn_alexander](https://x.com/nikkn_alexander).
+Open an [issue](https://github.com/nikkn/OptionsCone/issues).
 
 ## Disclaimer
 
